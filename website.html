@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="website.css">
+</head>
+ <link rel="stylesheet" href="website.css">
+<body>
+    <div class="nav">
+        <img src="logocap.png" alt="Logo" height="70px" width="70px">
+            <h1>NUROGEN AI<br>ACADEMY</h1>
+            <ul>
+                <li><a href="HomeW.html">Home</a></li>
+                <li><a href="AboutW.html">About</a></li>
+                <li><a href="CourcesW.html">Courses</a></li>
+                <li><a href="ContactW.html">Contact</a></li>
+            </ul>
+        <button onclick="joinNow()">Join Now</button>
+    </div>
+
+    
+<section>
+    <div class="herosection">
+        <h1>Learn Today,<br><span>Lead Tomorrow</span></h1>
+        <p>Build your future with Web Development,<br> Python and Artificial Intelligence.</p>
+        <br><button>Explore Courses</button>
+    </div>
+    <div class="image">
+        <img src="girl2.jpg" alt="girl2" height="200px" width="300px">
+    </div>
+</section>
+
+    <div class="about">
+        <h2>Our Popular Courses</h2>
+        <p>Choose your learning path and develop your skills.</p>
+    </div>
+
+<div class="container">
+    <div class="box1">
+        <img src="https://digi.gov.gr/wp-content/uploads/2026/11/6b67bd9e-5e72-432f-9083-ee6da7b22c78.jpg" alt="image" height="80px" width="150px">
+         <div class="box1-content">
+            <h3>Web Development Summary:</h3>
+            <p>Web development is the process of creating and maintaining websites using technologies like HTML, CSS, and JavaScript.</p>
+            </div>
+            <button onclick="learnMore()">Learn More</button>
+        
+    </div>
+
+    <div class="box2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU3mm1ijwFrkELTmsmOgfb3uGDb02LaM4lVWLy-x3iSQ&s=10" alt="image" height="80px" width="120px">
+        <div class="box2-content">
+            <h3>Python programming summary:</h3>
+            <p>Python is a simple, high-level programming language used to develop applications, automate tasks, analyze data, and build software.</p>
+        </div>
+        <button onclick="learnMore()">Learn More</button>
+    </div>
+
+    <div class="box3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclURj-3n1yQlyE_PnkC9yZBwMM6txiq55s6A4Px4Uzw&s=10" alt="image" height="80px" width="160px">
+        <div class="box3-content">
+            <h3>Artificial Intelligence summary:</h3>
+            <p>Artificial Intelligence is a technology that enables computers and machines to perform tasks that normally require human intelligence, such as learning, problem-solving, and decision-making.</p>
+        </div>
+        <button onclick="learnMore()">Learn More</button>
+    </div>
+</div>
+<div class="overlay" id="overlay">
+    <div class="popup">
+        <button class="close" onclick="closePopup()"></button>
+        <iframe src="learnmore.html"></iframe>
+    </div>
+</div>
+
+    <div class="academy">
+        <h2>Why Choose Our Academy?</h2>
+        <ul>
+            <li><img src="expert.png" alt="Expert guidance" height="100px" width="100px"><br>Expert guidance</li>
+            <li><img src="practical1.png" alt="Practical Learning" height="100px" width="100px"><br> Practical Learning</li>
+            <li><img src="career.png" alt="Career Support" height="100px" width="100px"><br> Career Support</li>
+        </ul>
+    </div>
+
+    <div class="contact">
+        <h2>Contact Us</h2><br>
+        <form>
+        <table>
+            <tr>
+                <td><label for="name">Name:</label></td>
+                <td><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email:</label></td>
+                <td><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+            </tr>
+            <tr>
+                <td><label for="course">Course:</label></td>
+                <td><input type="text" id="course" name="course" placeholder="Enter the course you're interested in" required></td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number:</label></td>
+                <td><input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required></td>
+            </tr>
+        </table>
+        <button type="submit" onclick="submit()">Register</button>
+    
+    </form>
+  
+
+    <footer>
+        <img src="logocap.png" alt="Logo" height="50px" width="50px">
+        <h4> NUROGEN AI <br>ACADEMY</h4>
+        <p>&copy; 2024 NUROGEN AI ACADEMY. All rights reserved.</p>
+        <ul>
+            <li><img src="insta.png" alt="Instagram" height="30px" width="30px"></li>
+            <li><img src="in.png" alt="LinkedIn" height="30px" width="30px"></li>
+            <li><img src="github.png" alt="GitHub" height="30px" width="30px"></li>
+        </ul>
+    </footer>
+
+    <script>
+        function joinNow() {
+            window.location.href = "Form.html";
+        }
+        function learnMore() {
+             document.getElementById("overlay").style.display = "flex";
+        }
+
+        function closePopup() {
+            document.getElementById("overlay").style.display = "none";
+        }
+        function submit() {
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let phone = document.getElementById("phone").value;
+            if(name === "" || email === "" || phone === "") {
+                alert("Please fill in all fields.");
+                return;
+            }else{
+                alert("Form submitted successfully!");
+            }
+        }
+
+      
+    </script>
+    
+</body>
+</html>
